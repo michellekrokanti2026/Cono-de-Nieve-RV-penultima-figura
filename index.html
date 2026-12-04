@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nieve en A-Frame</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene background="color: #E8F4F8">
+    <!-- Luces para dar volumen al cono, las 5 bolas, las bolitas y las galletas grandes -->
+    <a-light type="ambient" intensity="0.75"></a-light>
+    <a-light type="directional" position="2 5 4" intensity="0.95"></a-light>
+
+    <!-- Suelo -->
+    <a-plane
+      position="0 0 0"
+      rotation="-90 0 0"
+      width="16"
+      height="16"
+      color="#DCE8EC">
+    </a-plane>
+
+    <!-- Nieve / Helado con bolitas alrededor de cada esfera -->
+    <a-entity id="nieve-completa" position="0 0 0">
+      <!-- Cono / Barquillo apuntando hacia abajo -->
+      <a-cone
+        position="0 1.25 0"
+        rotation="180 0 0"
+        radius-bottom="0.95"
+        radius-top="0.01"
+        height="2.5"
+        color="#D28E46">
+      </a-cone>
+
+      <!-- Bola de nieve 1 (Grande - Fresa) + bolitas alrededor -->
+      <a-sphere position="0 2.95 0" radius="1.05" color="#FF6B8B">
+        <a-sphere position="0.00 0.25 1.03" radius="0.065" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="0.92 -0.15 0.48" radius="0.065" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.85 0.35 0.50" radius="0.065" color="#06D6A0" roughness="0.35"></a-sphere>
+        <a-sphere position="0.62 0.20 -0.82" radius="0.065" color="#9B5DE5" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.55 -0.25 -0.86" radius="0.065" color="#FF4D6D" roughness="0.35"></a-sphere>
+        <a-sphere position="0.38 -0.45 0.88" radius="0.065" color="#FFFDF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.42 0.55 0.78" radius="0.065" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="0.82 0.48 -0.42" radius="0.065" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.92 -0.28 -0.40" radius="0.065" color="#06D6A0" roughness="0.35"></a-sphere>
+      </a-sphere>
+
+      <!-- Bola de nieve 2 (Mediana/Grande - Vainilla) + bolitas alrededor -->
+      <a-sphere position="0 4.50 0" radius="0.85" color="#FFF6E5">
+        <a-sphere position="0.32 0.18 0.78" radius="0.055" color="#FF4D6D" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.74 -0.12 0.40" radius="0.055" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="0.72 0.28 -0.35" radius="0.055" color="#06D6A0" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.28 0.30 -0.75" radius="0.055" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="0.05 -0.22 -0.82" radius="0.055" color="#9B5DE5" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.22 -0.35 0.76" radius="0.055" color="#FF6B8B" roughness="0.35"></a-sphere>
+        <a-sphere position="0.45 0.42 0.58" radius="0.055" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.62 0.22 -0.52" radius="0.055" color="#06D6A0" roughness="0.35"></a-sphere>
+      </a-sphere>
+
+      <!-- Bola de nieve 3 (Azul) + bolitas alrededor -->
+      <a-sphere position="0 5.58 0" radius="0.54" color="#00BBF9">
+        <a-sphere position="-0.18 0.14 0.49" radius="0.042" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="0.49 -0.08 0.22" radius="0.042" color="#FF4D6D" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.45 0.22 -0.18" radius="0.042" color="#06D6A0" roughness="0.35"></a-sphere>
+        <a-sphere position="0.22 0.16 -0.47" radius="0.042" color="#FFFDF9" roughness="0.35"></a-sphere>
+        <a-sphere position="0.00 -0.15 0.52" radius="0.042" color="#9B5DE5" roughness="0.35"></a-sphere>
+        <a-sphere position="0.28 -0.22 0.41" radius="0.042" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.32 0.28 0.31" radius="0.042" color="#FF6B8B" roughness="0.35"></a-sphere>
+      </a-sphere>
+
+      <!-- Bola de nieve 4 (Verde menta) + bolitas alrededor -->
+      <a-sphere position="0 6.36 0" radius="0.36" color="#06D6A0">
+        <a-sphere position="0.14 0.10 0.32" radius="0.032" color="#FF4D6D" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.32 -0.06 0.15" radius="0.032" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="0.30 0.15 -0.13" radius="0.032" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.12 0.12 -0.32" radius="0.032" color="#9B5DE5" roughness="0.35"></a-sphere>
+        <a-sphere position="0.02 -0.10 -0.35" radius="0.032" color="#FFFDF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.22 -0.14 0.26" radius="0.032" color="#FF6B8B" roughness="0.35"></a-sphere>
+      </a-sphere>
+
+      <!-- Bola de nieve 5 (Punta - Morado) + bolitas alrededor -->
+      <a-sphere position="0 6.86 0" radius="0.22" color="#9B5DE5">
+        <a-sphere position="-0.08 0.06 0.20" radius="0.024" color="#FFD166" roughness="0.35"></a-sphere>
+        <a-sphere position="0.20 -0.04 0.09" radius="0.024" color="#00BBF9" roughness="0.35"></a-sphere>
+        <a-sphere position="-0.18 0.09 -0.09" radius="0.024" color="#06D6A0" roughness="0.35"></a-sphere>
+        <a-sphere position="0.09 0.07 -0.20" radius="0.024" color="#FF4D6D" roughness="0.35"></a-sphere>
+        <a-sphere position="0.00 -0.06 0.22" radius="0.024" color="#FFFDF9" roughness="0.35"></a-sphere>
+      </a-sphere>
+    </a-entity>
+
+    <!-- 3 Galletas tipo wafer bien grandes / flotando alrededor del helado -->
+    <a-entity id="galletas-wafer-gigantes" position="0 0 0">
+      <!-- 1. Galleta gigante de Fresa (rosa) -->
+      <a-entity position="1.85 1.35 1.15" rotation="-18 32 -14">
+        <a-box position="0 0 0" width="0.72" height="0.11" depth="2.35" color="#FF7AA2" roughness="0.65"></a-box>
+        <a-box position="0 0.095 0" width="0.67" height="0.08" depth="2.30" color="#FFB3C9" roughness="0.5"></a-box>
+        <a-box position="0 0.19 0" width="0.72" height="0.11" depth="2.35" color="#FF7AA2" roughness="0.65"></a-box>
+      </a-entity>
+
+      <!-- 2. Galleta gigante de Chocolate (café oscuro) -->
+      <a-entity position="-1.90 2.45 1.05" rotation="14 -38 16">
+        <a-box position="0 0 0" width="0.72" height="0.11" depth="2.35" color="#3A1D12" roughness="0.65"></a-box>
+        <a-box position="0 0.095 0" width="0.67" height="0.08" depth="2.30" color="#5C2E1B" roughness="0.5"></a-box>
+        <a-box position="0 0.19 0" width="0.72" height="0.11" depth="2.35" color="#3A1D12" roughness="0.65"></a-box>
+      </a-entity>
+
+      <!-- 3. Galleta gigante de Vainilla / Limón (amarilla) -->
+      <a-entity position="1.75 3.65 -1.10" rotation="-12 -28 -18">
+        <a-box position="0 0 0" width="0.72" height="0.11" depth="2.35" color="#FFD13B" roughness="0.65"></a-box>
+        <a-box position="0 0.095 0" width="0.67" height="0.08" depth="2.30" color="#FFF1A8" roughness="0.5"></a-box>
+        <a-box position="0 0.19 0" width="0.72" height="0.11" depth="2.35" color="#FFD13B" roughness="0.65"></a-box>
+      </a-entity>
+    </a-entity>
+
+    <!-- Cámara centrada para ver el helado, las bolitas y las galletas gigantes -->
+    <a-entity id="cam-rig" position="0 2.6 10.5">
+      <a-camera look-controls wasd-controls></a-camera>
+    </a-entity>
+  </a-scene>
+</body>
+</html>
